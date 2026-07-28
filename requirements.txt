@@ -1,0 +1,28 @@
+# Commodity Storage Pricing Model
+
+## Overview
+This project is part of the JPMorgan Chase & Co. Quantitative Research Virtual Experience Program on Forage.
+
+## Objective
+Build a pricing model to estimate the value of a natural gas storage contract.
+
+## Technologies Used
+- Python
+- Pandas
+
+## Features
+- Reads natural gas price data from CSV
+- Calculates storage contract value
+- Considers purchase price, selling price, and storage costs
+
+## How to Run
+
+```bash
+python commodity_storage_pricing.py
+```
+
+## Sample Output
+
+```
+Contract Value: $800,000.00
+```
